@@ -12,7 +12,7 @@ In extractive summarization, we create the summary from phrases or sentences in 
 3. **Title-Based Method**
     Claim: Words in titles and headings are positively relevant to summarization.
 4. **Cue-Phrase method**
-    Claim 1: Important sentences contain ‘bonus phrases’, such as significantly, In this paper we show, and In conclusion, while non-important sentences contain ‘stigma phrases’ such as hardly and impossible.
+    Claim 1: Important sentences contain ‘bonus phrases’, such as significantly, In this paper we show, and In conclusion, while non-important sentences contain ‘stigma phrases’ such as hard and impossible.
     Claim 2: These phrases can be detected automatically (Kupiec et al. 95; Teufel and Moens 97).
 5. **Word-frequency-based method** Claim: Important sentences contain words that occur “somewhat” frequently.
 6. **Cohesion-based methods** Claim: Important sentences/paragraphs are the highest connected entities in more or less elaborate semantic structures.
@@ -20,5 +20,9 @@ In extractive summarization, we create the summary from phrases or sentences in 
 
 # Summarization: Three Stages
 1. content selection: choose sentences to extract from the document.
-2. information ordering: choose an order to place them in the summary (may keep same ordering as in doc)
-3. sentence realization: clean up the sentences (may keep same sentences)
+2. information ordering: choose an order to place them in the summary (may keep the same ordering as in doc)
+3. sentence realization: clean up the sentences (may keep the same sentences)
+
+# Evaluation
+## ROUGE
+ROUGE stands for *Recall Oriented Understudy for Gisting Evaluation* and is a set of metrics and a software package used for evaluating automatic summarization and machine translation software in natural language processing.
