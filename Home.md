@@ -32,6 +32,7 @@ Pros and cons of ROUGE:
 **Cons:** ROUGE does not manage different words that have the same meaning, as it measures syntactical matches rather than semantics.
 
 More details about the ROUGE from [here](https://medium.com/nlplanet/two-minutes-nlp-learn-the-rouge-metric-by-examples-f179cc285499).
+[Python implementation of ROUGE](https://github.com/pltrdy/rouge)
 
 ## BLEU
 [here](https://medium.com/nlplanet/two-minutes-nlp-learn-the-bleu-metric-by-examples-df015ca73a86)
