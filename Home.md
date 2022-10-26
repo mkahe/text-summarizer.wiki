@@ -5,12 +5,20 @@ In extractive summarization, we create the summary from phrases or sentences in 
 
 # Approaches
 
-1. Position-based
+1. **Position-based**
     Claim: Important sentences occur at the beginning (and/or end) of texts.
-2. Optimum Position Policy (OPP)
+2. **Optimum Position Policy (OPP)**
     Claim: Important sentences are located at positions that are genre-dependent; these positions can be determined automatically through training (Lin and Hovy, 97).
-3. Title-Based Method
+3. **Title-Based Method**
     Claim: Words in titles and headings are positively relevant to summarization.
-4. Cue-Phrase method
+4. **Cue-Phrase method**
     Claim 1: Important sentences contain ‘bonus phrases’, such as significantly, In this paper we show, and In conclusion, while non-important sentences contain ‘stigma phrases’ such as hardly and impossible.
     Claim 2: These phrases can be detected automatically (Kupiec et al. 95; Teufel and Moens 97).
+5. **Word-frequency-based method** Claim: Important sentences contain words that occur “somewhat” frequently.
+6. **Cohesion-based methods** Claim: Important sentences/paragraphs are the highest connected entities in more or less elaborate semantic structures.
+7. **Cohesion: Coreference method** Build co-reference chains (noun/event identity, part- whole relations). Important sentences are those traversed by a large number of chains.
+
+# Summarization: Three Stages
+1. content selection: choose sentences to extract from the document.
+2. information ordering: choose an order to place them in the summary (may keep same ordering as in doc)
+3. sentence realization: clean up the sentences (may keep same sentences)
