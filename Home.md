@@ -26,3 +26,12 @@ In extractive summarization, we create the summary from phrases or sentences in 
 # Evaluation
 ## ROUGE
 ROUGE stands for *Recall Oriented Understudy for Gisting Evaluation* and is a set of metrics and a software package used for evaluating automatic summarization and machine translation software in natural language processing.
+
+Pros and cons of ROUGE:
+**Pros:** it correlates positively with human evaluation, it’s inexpensive to compute, and language-independent.
+**Cons:** ROUGE does not manage different words that have the same meaning, as it measures syntactical matches rather than semantics.
+
+More details about the ROUGE from [here](https://medium.com/nlplanet/two-minutes-nlp-learn-the-rouge-metric-by-examples-f179cc285499).
+
+## BLEU
+[here](https://medium.com/nlplanet/two-minutes-nlp-learn-the-bleu-metric-by-examples-df015ca73a86)
