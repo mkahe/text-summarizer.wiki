@@ -3,3 +3,14 @@ Here we will discuss a bit about the whole gist of text summarization and its di
 # Extractive summarization & Abstractive summarization
 In extractive summarization, we create the summary from phrases or sentences in the source document(s). While in the abstractive approach we express the ideas in the source documents using (at least in part) different words.
 
+# Approaches
+
+1. Position-based
+    Claim: Important sentences occur at the beginning (and/or end) of texts.
+2. Optimum Position Policy (OPP)
+    Claim: Important sentences are located at positions that are genre-dependent; these positions can be determined automatically through training (Lin and Hovy, 97).
+3. Title-Based Method
+    Claim: Words in titles and headings are positively relevant to summarization.
+4. Cue-Phrase method
+    Claim 1: Important sentences contain ‘bonus phrases’, such as significantly, In this paper we show, and In conclusion, while non-important sentences contain ‘stigma phrases’ such as hardly and impossible.
+    Claim 2: These phrases can be detected automatically (Kupiec et al. 95; Teufel and Moens 97).
